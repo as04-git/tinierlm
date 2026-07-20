@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# Training artifacts (the released checkpoint is committed explicitly)
+checkpoints/*.pt
+!checkpoints/tinierlm_soap_xsa_swa.pt
+*_log.json
+
+# Data (pulled from the Hugging Face Hub at runtime, never vendored)
+data/
+*.arrow
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/

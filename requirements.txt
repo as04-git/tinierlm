@@ -1,0 +1,7 @@
+# Runtime dependencies for src/ (the reproducible SOAP training path).
+# A CUDA build of torch is recommended; the winning runs used ~8GB VRAM.
+torch>=2.1
+numpy
+tokenizers
+datasets
+huggingface_hub
