@@ -1,0 +1,520 @@
+{
+  "baseline": {
+    "label": "baseline",
+    "val_ppl": [
+      {
+        "step": 120,
+        "tokens": 2695290,
+        "ppl": 16.4963
+      },
+      {
+        "step": 240,
+        "tokens": 5387850,
+        "ppl": 7.5703
+      },
+      {
+        "step": 360,
+        "tokens": 8081580,
+        "ppl": 5.4575
+      },
+      {
+        "step": 480,
+        "tokens": 10778820,
+        "ppl": 4.7839
+      },
+      {
+        "step": 600,
+        "tokens": 13470405,
+        "ppl": 4.3675
+      },
+      {
+        "step": 720,
+        "tokens": 16165890,
+        "ppl": 4.0755
+      },
+      {
+        "step": 840,
+        "tokens": 18863325,
+        "ppl": 3.8272
+      },
+      {
+        "step": 960,
+        "tokens": 21556665,
+        "ppl": 3.6294
+      },
+      {
+        "step": 1080,
+        "tokens": 24246885,
+        "ppl": 3.4806
+      },
+      {
+        "step": 1200,
+        "tokens": 26939835,
+        "ppl": 3.3946
+      },
+      {
+        "step": 1320,
+        "tokens": 29633565,
+        "ppl": 3.3654
+      }
+    ],
+    "muon_lr": 0.03,
+    "adamw_lr": 0.0008,
+    "final_test_ppl": 3.3411,
+    "final_val_ppl": 3.3606
+  },
+  "multiphase": {
+    "label": "multiphase_lr_cap",
+    "val_ppl": [
+      {
+        "step": 120,
+        "tokens": 2695290,
+        "ppl": 16.4966
+      },
+      {
+        "step": 240,
+        "tokens": 5387850,
+        "ppl": 7.7187
+      },
+      {
+        "step": 360,
+        "tokens": 8081580,
+        "ppl": 5.7823
+      },
+      {
+        "step": 480,
+        "tokens": 10778820,
+        "ppl": 5.0888
+      },
+      {
+        "step": 600,
+        "tokens": 13470405,
+        "ppl": 4.646
+      },
+      {
+        "step": 720,
+        "tokens": 16165890,
+        "ppl": 4.2501
+      },
+      {
+        "step": 840,
+        "tokens": 18863325,
+        "ppl": 4.0703
+      },
+      {
+        "step": 960,
+        "tokens": 21556665,
+        "ppl": 3.9214
+      },
+      {
+        "step": 1080,
+        "tokens": 24246885,
+        "ppl": 3.6297
+      },
+      {
+        "step": 1200,
+        "tokens": 26939835,
+        "ppl": 3.4172
+      },
+      {
+        "step": 1320,
+        "tokens": 29633565,
+        "ppl": 3.4572
+      }
+    ],
+    "muon_lr": 0.04,
+    "adamw_lr": 0.001,
+    "final_test_ppl": 3.4611,
+    "final_val_ppl": 3.4823
+  },
+  "full_367k": {
+    "label": "full_367k",
+    "val_ppl": [
+      {
+        "step": 120,
+        "tokens": 2692170,
+        "ppl": 16.7049
+      },
+      {
+        "step": 240,
+        "tokens": 5388435,
+        "ppl": 7.5974
+      },
+      {
+        "step": 360,
+        "tokens": 8079045,
+        "ppl": 5.4444
+      },
+      {
+        "step": 480,
+        "tokens": 10770630,
+        "ppl": 4.7829
+      },
+      {
+        "step": 600,
+        "tokens": 13467870,
+        "ppl": 4.3758
+      },
+      {
+        "step": 720,
+        "tokens": 16162380,
+        "ppl": 4.0616
+      },
+      {
+        "step": 840,
+        "tokens": 18854940,
+        "ppl": 3.8155
+      },
+      {
+        "step": 960,
+        "tokens": 21548280,
+        "ppl": 3.6169
+      },
+      {
+        "step": 1080,
+        "tokens": 24240255,
+        "ppl": 3.4763
+      },
+      {
+        "step": 1200,
+        "tokens": 26932620,
+        "ppl": 3.3864
+      },
+      {
+        "step": 1320,
+        "tokens": 29624595,
+        "ppl": 3.3543
+      }
+    ],
+    "muon_lr": 0.03,
+    "adamw_lr": 0.0008,
+    "final_test_ppl": 3.3261,
+    "final_val_ppl": 3.3471
+  },
+  "pos_weighted": {
+    "label": "pos_weighted",
+    "val_ppl": [
+      {
+        "step": 120,
+        "tokens": 2695290,
+        "ppl": 16.6379
+      },
+      {
+        "step": 240,
+        "tokens": 5387850,
+        "ppl": 7.558
+      },
+      {
+        "step": 360,
+        "tokens": 8081580,
+        "ppl": 5.4357
+      },
+      {
+        "step": 480,
+        "tokens": 10778820,
+        "ppl": 4.7745
+      },
+      {
+        "step": 600,
+        "tokens": 13470405,
+        "ppl": 4.3502
+      },
+      {
+        "step": 720,
+        "tokens": 16165890,
+        "ppl": 4.0583
+      },
+      {
+        "step": 840,
+        "tokens": 18863325,
+        "ppl": 3.8176
+      },
+      {
+        "step": 960,
+        "tokens": 21556665,
+        "ppl": 3.6173
+      },
+      {
+        "step": 1080,
+        "tokens": 24246885,
+        "ppl": 3.4663
+      },
+      {
+        "step": 1200,
+        "tokens": 26939835,
+        "ppl": 3.3818
+      },
+      {
+        "step": 1320,
+        "tokens": 29633565,
+        "ppl": 3.3544
+      }
+    ],
+    "muon_lr": 0.03,
+    "adamw_lr": 0.0008,
+    "final_test_ppl": 3.3296,
+    "final_val_ppl": 3.3499
+  },
+  "full_367k_pos_weighted": {
+    "label": "full_367k_pos_weighted",
+    "val_ppl": [
+      {
+        "step": 120,
+        "tokens": 2692170,
+        "ppl": 16.6464
+      },
+      {
+        "step": 240,
+        "tokens": 5388435,
+        "ppl": 7.4537
+      },
+      {
+        "step": 360,
+        "tokens": 8079045,
+        "ppl": 5.4264
+      },
+      {
+        "step": 480,
+        "tokens": 10770630,
+        "ppl": 4.7817
+      },
+      {
+        "step": 600,
+        "tokens": 13467870,
+        "ppl": 4.3713
+      },
+      {
+        "step": 720,
+        "tokens": 16162380,
+        "ppl": 4.0655
+      },
+      {
+        "step": 840,
+        "tokens": 18854940,
+        "ppl": 3.8156
+      },
+      {
+        "step": 960,
+        "tokens": 21548280,
+        "ppl": 3.6211
+      },
+      {
+        "step": 1080,
+        "tokens": 24240255,
+        "ppl": 3.4765
+      },
+      {
+        "step": 1200,
+        "tokens": 26932620,
+        "ppl": 3.389
+      },
+      {
+        "step": 1320,
+        "tokens": 29624595,
+        "ppl": 3.3551
+      }
+    ],
+    "muon_lr": 0.03,
+    "adamw_lr": 0.0008,
+    "final_test_ppl": 3.3289,
+    "final_val_ppl": 3.3485
+  },
+  "swa_80_c50": {
+    "label": "swa_80pct_c50",
+    "val_ppl": [
+      {
+        "step": 120,
+        "tokens": 2695290,
+        "ppl": 16.5946
+      },
+      {
+        "step": 240,
+        "tokens": 5387850,
+        "ppl": 7.5643
+      },
+      {
+        "step": 360,
+        "tokens": 8081580,
+        "ppl": 5.4519
+      },
+      {
+        "step": 480,
+        "tokens": 10778820,
+        "ppl": 4.7661
+      },
+      {
+        "step": 600,
+        "tokens": 13470405,
+        "ppl": 4.3586
+      },
+      {
+        "step": 720,
+        "tokens": 16165890,
+        "ppl": 4.0507
+      },
+      {
+        "step": 840,
+        "tokens": 18863325,
+        "ppl": 3.8174
+      },
+      {
+        "step": 960,
+        "tokens": 21556665,
+        "ppl": 3.6101
+      },
+      {
+        "step": 1080,
+        "tokens": 24246885,
+        "ppl": 3.4657
+      },
+      {
+        "step": 1200,
+        "tokens": 26939835,
+        "ppl": 3.3763
+      },
+      {
+        "step": 1320,
+        "tokens": 29633565,
+        "ppl": 3.3503
+      }
+    ],
+    "muon_lr": 0.03,
+    "adamw_lr": 0.0008,
+    "final_test_ppl": 3.3285,
+    "final_val_ppl": 3.3459,
+    "swa_test_ppl": 3.2872,
+    "swa_val_ppl": 3.3042
+  },
+  "swa_90_c25": {
+    "label": "swa_90pct_c25",
+    "val_ppl": [
+      {
+        "step": 120,
+        "tokens": 2695290,
+        "ppl": 16.6972
+      },
+      {
+        "step": 240,
+        "tokens": 5387850,
+        "ppl": 7.6371
+      },
+      {
+        "step": 360,
+        "tokens": 8081580,
+        "ppl": 5.4592
+      },
+      {
+        "step": 480,
+        "tokens": 10778820,
+        "ppl": 4.7649
+      },
+      {
+        "step": 600,
+        "tokens": 13470405,
+        "ppl": 4.3524
+      },
+      {
+        "step": 720,
+        "tokens": 16165890,
+        "ppl": 4.0538
+      },
+      {
+        "step": 840,
+        "tokens": 18863325,
+        "ppl": 3.8167
+      },
+      {
+        "step": 960,
+        "tokens": 21556665,
+        "ppl": 3.6172
+      },
+      {
+        "step": 1080,
+        "tokens": 24246885,
+        "ppl": 3.4678
+      },
+      {
+        "step": 1200,
+        "tokens": 26939835,
+        "ppl": 3.3799
+      },
+      {
+        "step": 1320,
+        "tokens": 29633565,
+        "ppl": 3.3535
+      }
+    ],
+    "muon_lr": 0.03,
+    "adamw_lr": 0.0008,
+    "final_test_ppl": 3.3266,
+    "final_val_ppl": 3.3483,
+    "swa_test_ppl": 3.2603,
+    "swa_val_ppl": 3.2809
+  },
+  "combo": {
+    "label": "combo_multiphase_full_swa",
+    "val_ppl": [
+      {
+        "step": 120,
+        "tokens": 2692170,
+        "ppl": 16.3015
+      },
+      {
+        "step": 240,
+        "tokens": 5388435,
+        "ppl": 8.0552
+      },
+      {
+        "step": 360,
+        "tokens": 8079045,
+        "ppl": 5.8131
+      },
+      {
+        "step": 480,
+        "tokens": 10770630,
+        "ppl": 5.1359
+      },
+      {
+        "step": 600,
+        "tokens": 13467870,
+        "ppl": 4.6427
+      },
+      {
+        "step": 720,
+        "tokens": 16162380,
+        "ppl": 4.2502
+      },
+      {
+        "step": 840,
+        "tokens": 18854940,
+        "ppl": 4.0614
+      },
+      {
+        "step": 960,
+        "tokens": 21548280,
+        "ppl": 3.9155
+      },
+      {
+        "step": 1080,
+        "tokens": 24240255,
+        "ppl": 3.6255
+      },
+      {
+        "step": 1200,
+        "tokens": 26932620,
+        "ppl": 3.4112
+      },
+      {
+        "step": 1320,
+        "tokens": 29624595,
+        "ppl": 3.4448
+      }
+    ],
+    "muon_lr": 0.04,
+    "adamw_lr": 0.001,
+    "final_test_ppl": 3.4539,
+    "final_val_ppl": 3.4753,
+    "swa_test_ppl": 3.307,
+    "swa_val_ppl": 3.3281
+  }
+}

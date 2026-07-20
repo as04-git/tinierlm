@@ -1,0 +1,114 @@
+Device: cuda
+GPU: NVIDIA GeForce RTX 4070 Laptop GPU | VRAM: 8.6GB
+Training set: 367315 stories
+
+============================================================
+  SOAP lr=0.01 + XSA, BS=128
+============================================================
+  Params: 4,979,072
+  [soap_lr0.01_xsa_bs128] 0% | 1s | ETA 1827s loss=18.344
+  [soap_lr0.01_xsa_bs128] 8% | 32s | ETA 388s loss=2.747
+  [soap_lr0.01_xsa_bs128] EVAL step=120 val_ppl=12.563 (42s)
+  [soap_lr0.01_xsa_bs128] 14% | 62s | ETA 387s loss=1.924
+  [soap_lr0.01_xsa_bs128] EVAL step=240 val_ppl=5.521 (82s)
+  [soap_lr0.01_xsa_bs128] 20% | 93s | ETA 368s loss=1.658
+  [soap_lr0.01_xsa_bs128] EVAL step=360 val_ppl=4.594 (122s)
+  [soap_lr0.01_xsa_bs128] 27% | 123s | ETA 331s loss=1.493
+  [soap_lr0.01_xsa_bs128] 35% | 153s | ETA 289s loss=1.457
+  [soap_lr0.01_xsa_bs128] EVAL step=480 val_ppl=4.155 (165s)
+  [soap_lr0.01_xsa_bs128] 41% | 183s | ETA 265s loss=1.383
+  [soap_lr0.01_xsa_bs128] EVAL step=600 val_ppl=3.865 (205s)
+  [soap_lr0.01_xsa_bs128] 47% | 213s | ETA 240s loss=1.313
+  [soap_lr0.01_xsa_bs128] EVAL step=720 val_ppl=3.644 (246s)
+  [soap_lr0.01_xsa_bs128] 54% | 246s | ETA 210s loss=1.320
+  [soap_lr0.01_xsa_bs128] 61% | 276s | ETA 174s loss=1.223
+  [soap_lr0.01_xsa_bs128] EVAL step=840 val_ppl=3.472 (286s)
+  [soap_lr0.01_xsa_bs128] 67% | 306s | ETA 148s loss=1.246
+  [soap_lr0.01_xsa_bs128] EVAL step=960 val_ppl=3.333 (327s)
+  [soap_lr0.01_xsa_bs128] 74% | 338s | ETA 118s loss=1.228
+  [soap_lr0.01_xsa_bs128] EVAL step=1080 val_ppl=3.233 (367s)
+  [soap_lr0.01_xsa_bs128] 81% | 368s | ETA 86s loss=1.193
+  [soap_lr0.01_xsa_bs128] 89% | 398s | ETA 51s loss=1.193
+  [soap_lr0.01_xsa_bs128] EVAL step=1200 val_ppl=3.177 (410s)
+  [soap_lr0.01_xsa_bs128] 95% | 428s | ETA 24s loss=1.125
+  [soap_lr0.01_xsa_bs128] EVAL step=1320 val_ppl=3.150 (451s)
+  [soap_lr0.01_xsa_bs128] 100% | 455s | ETA -0s loss=1.102
+  [soap_lr0.01_xsa_bs128] Final: test=3.128 val=3.145
+  [soap_lr0.01_xsa_bs128] SWA: test=3.103 val=3.121 (11 ckpts)
+
+============================================================
+  SOAP lr=0.02 + XSA, BS=128
+============================================================
+  [soap_lr0.02_xsa_bs128] 0% | 1s | ETA 874s loss=18.433
+  [soap_lr0.02_xsa_bs128] 8% | 31s | ETA 372s loss=2.695
+  [soap_lr0.02_xsa_bs128] EVAL step=120 val_ppl=11.410 (43s)
+  [soap_lr0.02_xsa_bs128] 14% | 61s | ETA 379s loss=1.879
+  [soap_lr0.02_xsa_bs128] EVAL step=240 val_ppl=5.471 (83s)
+  [soap_lr0.02_xsa_bs128] 20% | 91s | ETA 363s loss=1.598
+  [soap_lr0.02_xsa_bs128] EVAL step=360 val_ppl=4.613 (124s)
+  [soap_lr0.02_xsa_bs128] 27% | 124s | ETA 335s loss=1.566
+  [soap_lr0.02_xsa_bs128] 35% | 154s | ETA 292s loss=1.457
+  [soap_lr0.02_xsa_bs128] EVAL step=480 val_ppl=4.214 (164s)
+  [soap_lr0.02_xsa_bs128] 41% | 184s | ETA 269s loss=1.377
+  [soap_lr0.02_xsa_bs128] EVAL step=600 val_ppl=3.931 (205s)
+  [soap_lr0.02_xsa_bs128] 47% | 215s | ETA 242s loss=1.347
+  [soap_lr0.02_xsa_bs128] EVAL step=720 val_ppl=3.706 (244s)
+  [soap_lr0.02_xsa_bs128] 54% | 245s | ETA 209s loss=1.334
+  [soap_lr0.02_xsa_bs128] 61% | 275s | ETA 173s loss=1.277
+  [soap_lr0.02_xsa_bs128] EVAL step=840 val_ppl=3.511 (288s)
+  [soap_lr0.02_xsa_bs128] 68% | 305s | ETA 146s loss=1.235
+  [soap_lr0.02_xsa_bs128] EVAL step=960 val_ppl=3.346 (328s)
+  [soap_lr0.02_xsa_bs128] 74% | 335s | ETA 120s loss=1.221
+  [soap_lr0.02_xsa_bs128] EVAL step=1080 val_ppl=3.228 (369s)
+  [soap_lr0.02_xsa_bs128] 81% | 369s | ETA 87s loss=1.213
+  [soap_lr0.02_xsa_bs128] 88% | 399s | ETA 53s loss=1.179
+  [soap_lr0.02_xsa_bs128] EVAL step=1200 val_ppl=3.156 (409s)
+  [soap_lr0.02_xsa_bs128] 94% | 429s | ETA 26s loss=1.139
+  [soap_lr0.02_xsa_bs128] EVAL step=1320 val_ppl=3.130 (450s)
+  [soap_lr0.02_xsa_bs128] 100% | 455s | ETA -0s loss=1.095
+  [soap_lr0.02_xsa_bs128] Final: test=3.104 val=3.121
+  [soap_lr0.02_xsa_bs128] SWA: test=3.064 val=3.082 (11 ckpts)
+
+============================================================
+  SOAP lr=0.03 + XSA, BS=128
+============================================================
+  [soap_lr0.03_xsa_bs128] 0% | 1s | ETA 941s loss=18.433
+  [soap_lr0.03_xsa_bs128] 7% | 31s | ETA 388s loss=2.634
+  [soap_lr0.03_xsa_bs128] EVAL step=120 val_ppl=11.094 (41s)
+  [soap_lr0.03_xsa_bs128] 13% | 61s | ETA 390s loss=1.887
+  [soap_lr0.03_xsa_bs128] EVAL step=240 val_ppl=5.560 (82s)
+  [soap_lr0.03_xsa_bs128] 20% | 91s | ETA 373s loss=1.633
+  [soap_lr0.03_xsa_bs128] EVAL step=360 val_ppl=4.715 (125s)
+  [soap_lr0.03_xsa_bs128] 27% | 126s | ETA 340s loss=1.591
+  [soap_lr0.03_xsa_bs128] 35% | 156s | ETA 287s loss=1.423
+  [soap_lr0.03_xsa_bs128] EVAL step=480 val_ppl=4.349 (166s)
+  [soap_lr0.03_xsa_bs128] 41% | 186s | ETA 265s loss=1.463
+  [soap_lr0.03_xsa_bs128] EVAL step=600 val_ppl=4.062 (207s)
+  [soap_lr0.03_xsa_bs128] 47% | 216s | ETA 241s loss=1.365
+  [soap_lr0.03_xsa_bs128] EVAL step=720 val_ppl=3.805 (248s)
+  [soap_lr0.03_xsa_bs128] 54% | 248s | ETA 212s loss=1.362
+  [soap_lr0.03_xsa_bs128] 61% | 279s | ETA 175s loss=1.264
+  [soap_lr0.03_xsa_bs128] EVAL step=840 val_ppl=3.581 (289s)
+  [soap_lr0.03_xsa_bs128] 67% | 309s | ETA 149s loss=1.218
+  [soap_lr0.03_xsa_bs128] EVAL step=960 val_ppl=3.399 (330s)
+  [soap_lr0.03_xsa_bs128] 73% | 339s | ETA 122s loss=1.207
+  [soap_lr0.03_xsa_bs128] EVAL step=1080 val_ppl=3.258 (374s)
+  [soap_lr0.03_xsa_bs128] 81% | 374s | ETA 88s loss=1.231
+  [soap_lr0.03_xsa_bs128] 88% | 405s | ETA 53s loss=1.186
+  [soap_lr0.03_xsa_bs128] EVAL step=1200 val_ppl=3.175 (414s)
+  [soap_lr0.03_xsa_bs128] 95% | 435s | ETA 21s loss=1.196
+  [soap_lr0.03_xsa_bs128] EVAL step=1320 val_ppl=3.148 (455s)
+  [soap_lr0.03_xsa_bs128] 100% | 460s | ETA -0s loss=1.100
+  [soap_lr0.03_xsa_bs128] Final: test=3.122 val=3.139
+  [soap_lr0.03_xsa_bs128] SWA: test=3.062 val=3.079 (11 ckpts)
+
+============================================================
+  SOAP lr=0.03 + XSA, BS=256
+============================================================
+  [soap_lr0.03_xsa_bs256] 0% | 3s | ETA 2066s loss=18.359
+  [soap_lr0.03_xsa_bs256] 2% | 35s | ETA 1619s loss=4.793
+  [soap_lr0.03_xsa_bs256] 4% | 66s | ETA 1571s loss=3.343
+  [soap_lr0.03_xsa_bs256] 6% | 100s | ETA 1523s loss=3.094
+  [soap_lr0.03_xsa_bs256] 8% | 134s | ETA 1487s loss=2.894
+  [soap_lr0.03_xsa_bs256] EVAL step=60 val_ppl=16.478 (151s)
+  [soap_lr0.03_xsa_bs256] 10% | 164s | ETA 1495s loss=2.733

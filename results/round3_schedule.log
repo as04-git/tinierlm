@@ -1,0 +1,332 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Dataset sizes: 150K train=150000, full train=367315
+============================================================
+  EXP 0: BASELINE (m=0.03 a=8e-4 cap=15, 150K stories)
+============================================================
+  Params: 4,979,072
+  [baseline] 0% | 2s elapsed | ETA 2293s loss=17.581 cap=15
+  [baseline] 3% | 17s elapsed | ETA 504s loss=4.352 cap=15
+  [baseline] 6% | 32s elapsed | ETA 465s loss=3.129 cap=15
+  [baseline] EVAL step=120 val_ppl=16.496 (53s)
+  [baseline] 9% | 54s elapsed | ETA 542s loss=2.769 cap=15
+  [baseline] 12% | 69s elapsed | ETA 498s loss=2.479 cap=15
+  [baseline] 15% | 84s elapsed | ETA 460s loss=2.181 cap=15
+  [baseline] EVAL step=240 val_ppl=7.570 (108s)
+  [baseline] 18% | 108s elapsed | ETA 491s loss=2.056 cap=15
+  [baseline] 22% | 123s elapsed | ETA 448s loss=1.819 cap=15
+  [baseline] 25% | 138s elapsed | ETA 414s loss=1.699 cap=15
+  [baseline] EVAL step=360 val_ppl=5.458 (156s)
+  [baseline] 27% | 156s elapsed | ETA 423s loss=1.691 cap=15
+  [baseline] 30% | 172s elapsed | ETA 399s loss=1.686 cap=15
+  [baseline] 34% | 187s elapsed | ETA 371s loss=1.588 cap=15
+  [baseline] EVAL step=480 val_ppl=4.784 (210s)
+  [baseline] 36% | 210s elapsed | ETA 374s loss=1.611 cap=15
+  [baseline] 41% | 225s elapsed | ETA 319s loss=1.470 cap=15
+  [baseline] EVAL step=600 val_ppl=4.368 (239s)
+  [baseline] 46% | 241s elapsed | ETA 286s loss=1.477 cap=15
+  [baseline] 52% | 256s elapsed | ETA 239s loss=1.406 cap=15
+  [baseline] EVAL step=720 val_ppl=4.076 (267s)
+  [baseline] 56% | 271s elapsed | ETA 217s loss=1.393 cap=15
+  [baseline] 62% | 286s elapsed | ETA 179s loss=1.324 cap=15
+  [baseline] EVAL step=840 val_ppl=3.827 (295s)
+  [baseline] 65% | 301s elapsed | ETA 160s loss=1.327 cap=15
+  [baseline] 71% | 316s elapsed | ETA 127s loss=1.287 cap=15
+  [baseline] EVAL step=960 val_ppl=3.629 (322s)
+  [baseline] 75% | 331s elapsed | ETA 109s loss=1.278 cap=15
+  [baseline] EVAL step=1080 val_ppl=3.481 (350s)
+  [baseline] 81% | 350s elapsed | ETA 83s loss=1.230 cap=15
+  [baseline] 86% | 365s elapsed | ETA 57s loss=1.207 cap=15
+  [baseline] EVAL step=1200 val_ppl=3.395 (378s)
+  [baseline] 90% | 380s elapsed | ETA 41s loss=1.208 cap=15
+  [baseline] 95% | 395s elapsed | ETA 19s loss=1.209 cap=15
+  [baseline] EVAL step=1320 val_ppl=3.365 (410s)
+  [baseline] 99% | 410s elapsed | ETA 5s loss=1.211 cap=15
+  [baseline] 100% | 413s elapsed | ETA -0s loss=1.206 cap=15
+  [baseline] DONE: test_ppl=3.341 val_ppl=3.361
+
+============================================================
+  EXP 1: Multi-phase LR + softcap schedule
+============================================================
+  [multiphase_lr_cap] 0% | 0s elapsed | ETA 300s loss=16.090 cap=12.0
+  [multiphase_lr_cap] 6% | 15s elapsed | ETA 257s loss=3.232 cap=12.0
+  [multiphase_lr_cap] EVAL step=120 val_ppl=16.497 (29s)
+  [multiphase_lr_cap] 10% | 30s elapsed | ETA 284s loss=2.813 cap=12.0
+  [multiphase_lr_cap] 15% | 45s elapsed | ETA 253s loss=2.236 cap=12.0
+  [multiphase_lr_cap] EVAL step=240 val_ppl=7.719 (57s)
+  [multiphase_lr_cap] 19% | 60s elapsed | ETA 250s loss=1.967 cap=12.0
+  [multiphase_lr_cap] 25% | 76s elapsed | ETA 226s loss=1.759 cap=12.0
+  [multiphase_lr_cap] EVAL step=360 val_ppl=5.782 (85s)
+  [multiphase_lr_cap] 29% | 91s elapsed | ETA 219s loss=1.714 cap=12.0
+  [multiphase_lr_cap] 35% | 106s elapsed | ETA 198s loss=1.621 cap=12.70884
+  [multiphase_lr_cap] EVAL step=480 val_ppl=5.089 (113s)
+  [multiphase_lr_cap] 39% | 121s elapsed | ETA 189s loss=1.562 cap=13.33947
+  [multiphase_lr_cap] 45% | 136s elapsed | ETA 169s loss=1.576 cap=14.1683175
+  [multiphase_lr_cap] EVAL step=600 val_ppl=4.646 (141s)
+  [multiphase_lr_cap] 49% | 151s elapsed | ETA 159s loss=1.433 cap=14.796705
+  [multiphase_lr_cap] EVAL step=720 val_ppl=4.250 (170s)
+  [multiphase_lr_cap] 54% | 170s elapsed | ETA 145s loss=1.434 cap=15.582944999999999
+  [multiphase_lr_cap] 60% | 185s elapsed | ETA 124s loss=1.453 cap=16.4819925
+  [multiphase_lr_cap] EVAL step=840 val_ppl=4.070 (197s)
+  [multiphase_lr_cap] 64% | 200s elapsed | ETA 114s loss=1.404 cap=17.0547075
+  [multiphase_lr_cap] 70% | 215s elapsed | ETA 94s loss=1.381 cap=17.9409825
+  [multiphase_lr_cap] EVAL step=960 val_ppl=3.921 (225s)
+  [multiphase_lr_cap] 74% | 230s elapsed | ETA 81s loss=1.358 cap=18.0
+  [multiphase_lr_cap] 79% | 245s elapsed | ETA 63s loss=1.311 cap=18.0
+  [multiphase_lr_cap] EVAL step=1080 val_ppl=3.630 (253s)
+  [multiphase_lr_cap] 84% | 260s elapsed | ETA 51s loss=1.285 cap=18.0
+  [multiphase_lr_cap] 89% | 275s elapsed | ETA 35s loss=1.194 cap=18.0
+  [multiphase_lr_cap] EVAL step=1200 val_ppl=3.417 (282s)
+  [multiphase_lr_cap] 93% | 290s elapsed | ETA 21s loss=1.198 cap=18.0
+  [multiphase_lr_cap] 98% | 305s elapsed | ETA 5s loss=1.197 cap=18.0
+  [multiphase_lr_cap] EVAL step=1320 val_ppl=3.457 (311s)
+  [multiphase_lr_cap] 100% | 314s elapsed | ETA -0s loss=1.248 cap=18.0
+  [multiphase_lr_cap] DONE: test_ppl=3.461 val_ppl=3.482
+
+============================================================
+  EXP 2a: All 367K stories (same LRs as baseline)
+============================================================
+  [full_367k] 0% | 0s elapsed | ETA 256s loss=18.446 cap=15
+  [full_367k] 5% | 15s elapsed | ETA 263s loss=3.248 cap=15
+  [full_367k] EVAL step=120 val_ppl=16.705 (29s)
+  [full_367k] 10% | 30s elapsed | ETA 281s loss=2.695 cap=15
+  [full_367k] 15% | 45s elapsed | ETA 254s loss=2.281 cap=15
+  [full_367k] EVAL step=240 val_ppl=7.597 (57s)
+  [full_367k] 19% | 61s elapsed | ETA 251s loss=1.965 cap=15
+  [full_367k] 26% | 76s elapsed | ETA 221s loss=1.721 cap=15
+  [full_367k] EVAL step=360 val_ppl=5.444 (85s)
+  [full_367k] 29% | 91s elapsed | ETA 218s loss=1.651 cap=15
+  [full_367k] 35% | 106s elapsed | ETA 193s loss=1.540 cap=15
+  [full_367k] EVAL step=480 val_ppl=4.783 (113s)
+  [full_367k] 39% | 121s elapsed | ETA 188s loss=1.496 cap=15
+  [full_367k] EVAL step=600 val_ppl=4.376 (140s)
+  [full_367k] 45% | 140s elapsed | ETA 171s loss=1.438 cap=15
+  [full_367k] 51% | 155s elapsed | ETA 152s loss=1.494 cap=15
+  [full_367k] EVAL step=720 val_ppl=4.062 (167s)
+  [full_367k] 55% | 170s elapsed | ETA 140s loss=1.407 cap=15
+  [full_367k] 60% | 185s elapsed | ETA 122s loss=1.357 cap=15
+  [full_367k] EVAL step=840 val_ppl=3.816 (196s)
+  [full_367k] 65% | 200s elapsed | ETA 109s loss=1.296 cap=15
+  [full_367k] 70% | 215s elapsed | ETA 92s loss=1.278 cap=15
+  [full_367k] EVAL step=960 val_ppl=3.617 (224s)
+  [full_367k] 74% | 230s elapsed | ETA 79s loss=1.296 cap=15
+  [full_367k] 80% | 245s elapsed | ETA 62s loss=1.247 cap=15
+  [full_367k] EVAL step=1080 val_ppl=3.476 (252s)
+  [full_367k] 84% | 260s elapsed | ETA 49s loss=1.226 cap=15
+  [full_367k] EVAL step=1200 val_ppl=3.386 (280s)
+  [full_367k] 90% | 280s elapsed | ETA 32s loss=1.202 cap=15
+  [full_367k] 96% | 295s elapsed | ETA 13s loss=1.222 cap=15
+  [full_367k] EVAL step=1320 val_ppl=3.354 (307s)
+  [full_367k] 100% | 310s elapsed | ETA -0s loss=1.161 cap=15
+  [full_367k] DONE: test_ppl=3.326 val_ppl=3.347
+
+============================================================
+  EXP 2b: Position-weighted loss (down-weight first 8 tokens)
+============================================================
+  Position weights (first 10): [0.30000001192092896, 0.38749998807907104, 0.4749999940395355, 0.5625, 0.6499999761581421, 0.737500011920929, 0.824999988079071, 0.9125000238418579, 1.0, 1.0]
+  [pos_weighted] 0% | 0s elapsed | ETA 247s loss=18.080 cap=15
+  [pos_weighted] 6% | 15s elapsed | ETA 234s loss=3.210 cap=15
+  [pos_weighted] EVAL step=120 val_ppl=16.638 (28s)
+  [pos_weighted] 10% | 30s elapsed | ETA 274s loss=2.685 cap=15
+  [pos_weighted] 16% | 45s elapsed | ETA 239s loss=2.167 cap=15
+  [pos_weighted] EVAL step=240 val_ppl=7.558 (55s)
+  [pos_weighted] 20% | 60s elapsed | ETA 246s loss=1.864 cap=15
+  [pos_weighted] 26% | 75s elapsed | ETA 218s loss=1.681 cap=15
+  [pos_weighted] EVAL step=360 val_ppl=5.436 (83s)
+  [pos_weighted] 30% | 91s elapsed | ETA 211s loss=1.611 cap=15
+  [pos_weighted] 36% | 106s elapsed | ETA 192s loss=1.554 cap=15
+  [pos_weighted] EVAL step=480 val_ppl=4.775 (111s)
+  [pos_weighted] 40% | 121s elapsed | ETA 182s loss=1.494 cap=15
+  [pos_weighted] EVAL step=600 val_ppl=4.350 (139s)
+  [pos_weighted] 45% | 139s elapsed | ETA 170s loss=1.438 cap=15
+  [pos_weighted] 51% | 154s elapsed | ETA 148s loss=1.404 cap=15
+  [pos_weighted] EVAL step=720 val_ppl=4.058 (167s)
+  [pos_weighted] 55% | 169s elapsed | ETA 140s loss=1.391 cap=15
+  [pos_weighted] 61% | 184s elapsed | ETA 119s loss=1.309 cap=15
+  [pos_weighted] EVAL step=840 val_ppl=3.818 (195s)
+  [pos_weighted] 65% | 199s elapsed | ETA 109s loss=1.342 cap=15
+  [pos_weighted] 71% | 215s elapsed | ETA 89s loss=1.258 cap=15
+  [pos_weighted] EVAL step=960 val_ppl=3.617 (222s)
+  [pos_weighted] 74% | 230s elapsed | ETA 79s loss=1.263 cap=15
+  [pos_weighted] 80% | 245s elapsed | ETA 60s loss=1.171 cap=15
+  [pos_weighted] EVAL step=1080 val_ppl=3.466 (250s)
+  [pos_weighted] 84% | 260s elapsed | ETA 48s loss=1.201 cap=15
+  [pos_weighted] EVAL step=1200 val_ppl=3.382 (278s)
+  [pos_weighted] 90% | 278s elapsed | ETA 31s loss=1.194 cap=15
+  [pos_weighted] 96% | 293s elapsed | ETA 13s loss=1.122 cap=15
+  [pos_weighted] EVAL step=1320 val_ppl=3.354 (306s)
+  [pos_weighted] 100% | 308s elapsed | ETA 0s loss=1.129 cap=15
+  [pos_weighted] 100% | 309s elapsed | ETA -0s loss=1.187 cap=15
+  [pos_weighted] DONE: test_ppl=3.330 val_ppl=3.350
+
+============================================================
+  EXP 2c: All 367K + position-weighted
+============================================================
+  [full_367k_pos_weighted] 0% | 0s elapsed | ETA 262s loss=18.449 cap=15
+  [full_367k_pos_weighted] 6% | 15s elapsed | ETA 253s loss=3.240 cap=15
+  [full_367k_pos_weighted] EVAL step=120 val_ppl=16.646 (28s)
+  [full_367k_pos_weighted] 10% | 30s elapsed | ETA 273s loss=2.697 cap=15
+  [full_367k_pos_weighted] 15% | 45s elapsed | ETA 248s loss=2.132 cap=15
+  [full_367k_pos_weighted] EVAL step=240 val_ppl=7.454 (56s)
+  [full_367k_pos_weighted] 20% | 60s elapsed | ETA 245s loss=1.939 cap=15
+  [full_367k_pos_weighted] 26% | 76s elapsed | ETA 222s loss=1.693 cap=15
+  [full_367k_pos_weighted] EVAL step=360 val_ppl=5.426 (84s)
+  [full_367k_pos_weighted] 30% | 91s elapsed | ETA 214s loss=1.596 cap=15
+  [full_367k_pos_weighted] 36% | 106s elapsed | ETA 190s loss=1.574 cap=15
+  [full_367k_pos_weighted] EVAL step=480 val_ppl=4.782 (112s)
+  [full_367k_pos_weighted] 40% | 121s elapsed | ETA 184s loss=1.483 cap=15
+  [full_367k_pos_weighted] EVAL step=600 val_ppl=4.371 (139s)
+  [full_367k_pos_weighted] 45% | 139s elapsed | ETA 170s loss=1.414 cap=15
+  [full_367k_pos_weighted] 50% | 154s elapsed | ETA 151s loss=1.387 cap=15
+  [full_367k_pos_weighted] EVAL step=720 val_ppl=4.065 (167s)
+  [full_367k_pos_weighted] 55% | 169s elapsed | ETA 141s loss=1.392 cap=15
+  [full_367k_pos_weighted] 60% | 184s elapsed | ETA 122s loss=1.305 cap=15
+  [full_367k_pos_weighted] EVAL step=840 val_ppl=3.816 (196s)
+  [full_367k_pos_weighted] 64% | 199s elapsed | ETA 111s loss=1.338 cap=15
+  [full_367k_pos_weighted] 70% | 214s elapsed | ETA 93s loss=1.258 cap=15
+  [full_367k_pos_weighted] EVAL step=960 val_ppl=3.621 (224s)
+  [full_367k_pos_weighted] 74% | 230s elapsed | ETA 80s loss=1.273 cap=15
+  [full_367k_pos_weighted] 80% | 245s elapsed | ETA 62s loss=1.201 cap=15
+  [full_367k_pos_weighted] EVAL step=1080 val_ppl=3.476 (252s)
+  [full_367k_pos_weighted] 84% | 260s elapsed | ETA 50s loss=1.221 cap=15
+  [full_367k_pos_weighted] EVAL step=1200 val_ppl=3.389 (280s)
+  [full_367k_pos_weighted] 90% | 280s elapsed | ETA 32s loss=1.182 cap=15
+  [full_367k_pos_weighted] 96% | 295s elapsed | ETA 13s loss=1.201 cap=15
+  [full_367k_pos_weighted] EVAL step=1320 val_ppl=3.355 (307s)
+  [full_367k_pos_weighted] 100% | 310s elapsed | ETA 1s loss=1.206 cap=15
+  [full_367k_pos_weighted] 100% | 311s elapsed | ETA -0s loss=1.145 cap=15
+  [full_367k_pos_weighted] DONE: test_ppl=3.329 val_ppl=3.349
+
+============================================================
+  EXP 3a: SWA last 20%, cycle=50 steps
+============================================================
+  [swa_80pct_c50] 0% | 0s elapsed | ETA 255s loss=18.075 cap=15
+  [swa_80pct_c50] 6% | 15s elapsed | ETA 232s loss=3.232 cap=15
+  [swa_80pct_c50] EVAL step=120 val_ppl=16.595 (27s)
+  [swa_80pct_c50] 10% | 30s elapsed | ETA 265s loss=2.653 cap=15
+  [swa_80pct_c50] 16% | 45s elapsed | ETA 240s loss=2.158 cap=15
+  [swa_80pct_c50] EVAL step=240 val_ppl=7.564 (55s)
+  [swa_80pct_c50] 20% | 60s elapsed | ETA 242s loss=1.913 cap=15
+  [swa_80pct_c50] 26% | 76s elapsed | ETA 220s loss=1.714 cap=15
+  [swa_80pct_c50] EVAL step=360 val_ppl=5.452 (84s)
+  [swa_80pct_c50] 30% | 91s elapsed | ETA 215s loss=1.638 cap=15
+  [swa_80pct_c50] 36% | 106s elapsed | ETA 192s loss=1.564 cap=15
+  [swa_80pct_c50] EVAL step=480 val_ppl=4.766 (111s)
+  [swa_80pct_c50] 40% | 121s elapsed | ETA 183s loss=1.490 cap=15
+  [swa_80pct_c50] EVAL step=600 val_ppl=4.359 (139s)
+  [swa_80pct_c50] 45% | 139s elapsed | ETA 170s loss=1.458 cap=15
+  [swa_80pct_c50] 51% | 154s elapsed | ETA 149s loss=1.446 cap=15
+  [swa_80pct_c50] EVAL step=720 val_ppl=4.051 (167s)
+  [swa_80pct_c50] 55% | 169s elapsed | ETA 140s loss=1.369 cap=15
+  [swa_80pct_c50] 61% | 184s elapsed | ETA 120s loss=1.340 cap=15
+  [swa_80pct_c50] EVAL step=840 val_ppl=3.817 (194s)
+  [swa_80pct_c50] 65% | 199s elapsed | ETA 110s loss=1.307 cap=15
+  [swa_80pct_c50] 71% | 214s elapsed | ETA 89s loss=1.323 cap=15
+  [swa_80pct_c50] EVAL step=960 val_ppl=3.610 (222s)
+  [swa_80pct_c50] 75% | 229s elapsed | ETA 78s loss=1.263 cap=15
+  [swa_80pct_c50] 80% | 245s elapsed | ETA 60s loss=1.241 cap=15
+  [swa_80pct_c50] EVAL step=1080 val_ppl=3.466 (250s)
+  [swa_80pct_c50] 84% | 260s elapsed | ETA 48s loss=1.219 cap=15
+  [swa_80pct_c50] EVAL step=1200 val_ppl=3.376 (278s)
+  [swa_80pct_c50] 90% | 279s elapsed | ETA 31s loss=1.213 cap=15
+  [swa_80pct_c50] 96% | 294s elapsed | ETA 13s loss=1.190 cap=15
+  [swa_80pct_c50] EVAL step=1320 val_ppl=3.350 (306s)
+  [swa_80pct_c50] 100% | 309s elapsed | ETA 1s loss=1.182 cap=15
+  [swa_80pct_c50] 100% | 309s elapsed | ETA -0s loss=1.204 cap=15
+  [swa_80pct_c50] SWA: test_ppl=3.287 val_ppl=3.304 (averaged 8 checkpoints)
+  [swa_80pct_c50] DONE: test_ppl=3.329 val_ppl=3.346
+
+============================================================
+  EXP 3b: SWA last 10%, cycle=25 steps
+============================================================
+  [swa_90pct_c25] 0% | 0s elapsed | ETA 257s loss=17.687 cap=15
+  [swa_90pct_c25] 6% | 15s elapsed | ETA 253s loss=3.247 cap=15
+  [swa_90pct_c25] EVAL step=120 val_ppl=16.697 (28s)
+  [swa_90pct_c25] 10% | 30s elapsed | ETA 282s loss=2.707 cap=15
+  [swa_90pct_c25] 15% | 45s elapsed | ETA 250s loss=2.210 cap=15
+  [swa_90pct_c25] EVAL step=240 val_ppl=7.637 (56s)
+  [swa_90pct_c25] 20% | 61s elapsed | ETA 249s loss=1.950 cap=15
+  [swa_90pct_c25] 25% | 76s elapsed | ETA 225s loss=1.683 cap=15
+  [swa_90pct_c25] EVAL step=360 val_ppl=5.459 (84s)
+  [swa_90pct_c25] 29% | 91s elapsed | ETA 218s loss=1.668 cap=15
+  [swa_90pct_c25] 35% | 106s elapsed | ETA 196s loss=1.531 cap=15
+  [swa_90pct_c25] EVAL step=480 val_ppl=4.765 (112s)
+  [swa_90pct_c25] 39% | 121s elapsed | ETA 186s loss=1.517 cap=15
+  [swa_90pct_c25] EVAL step=600 val_ppl=4.352 (140s)
+  [swa_90pct_c25] 45% | 140s elapsed | ETA 172s loss=1.455 cap=15
+  [swa_90pct_c25] 51% | 156s elapsed | ETA 150s loss=1.428 cap=15
+  [swa_90pct_c25] EVAL step=720 val_ppl=4.054 (168s)
+  [swa_90pct_c25] 55% | 171s elapsed | ETA 140s loss=1.369 cap=15
+  [swa_90pct_c25] 61% | 186s elapsed | ETA 120s loss=1.372 cap=15
+  [swa_90pct_c25] EVAL step=840 val_ppl=3.817 (195s)
+  [swa_90pct_c25] 65% | 201s elapsed | ETA 109s loss=1.340 cap=15
+  [swa_90pct_c25] 71% | 216s elapsed | ETA 89s loss=1.278 cap=15
+  [swa_90pct_c25] EVAL step=960 val_ppl=3.617 (223s)
+  [swa_90pct_c25] 75% | 231s elapsed | ETA 78s loss=1.277 cap=15
+  [swa_90pct_c25] 80% | 246s elapsed | ETA 60s loss=1.187 cap=15
+  [swa_90pct_c25] EVAL step=1080 val_ppl=3.468 (252s)
+  [swa_90pct_c25] 85% | 261s elapsed | ETA 47s loss=1.223 cap=15
+  [swa_90pct_c25] EVAL step=1200 val_ppl=3.380 (279s)
+  [swa_90pct_c25] 90% | 280s elapsed | ETA 32s loss=1.216 cap=15
+  [swa_90pct_c25] 96% | 295s elapsed | ETA 13s loss=1.187 cap=15
+  [swa_90pct_c25] EVAL step=1320 val_ppl=3.353 (308s)
+  [swa_90pct_c25] 100% | 310s elapsed | ETA 1s loss=1.188 cap=15
+  [swa_90pct_c25] 100% | 311s elapsed | ETA -0s loss=1.202 cap=15
+  [swa_90pct_c25] SWA: test_ppl=3.260 val_ppl=3.281 (averaged 11 checkpoints)
+  [swa_90pct_c25] DONE: test_ppl=3.327 val_ppl=3.348
+
+============================================================
+  EXP 4: Multiphase + full dataset + SWA
+============================================================
+  [combo_multiphase_full_swa] 0% | 0s elapsed | ETA 263s loss=15.315 cap=12.0
+  [combo_multiphase_full_swa] 6% | 15s elapsed | ETA 254s loss=3.208 cap=12.0
+  [combo_multiphase_full_swa] EVAL step=120 val_ppl=16.301 (28s)
+  [combo_multiphase_full_swa] 10% | 30s elapsed | ETA 277s loss=2.697 cap=12.0
+  [combo_multiphase_full_swa] 15% | 45s elapsed | ETA 250s loss=2.253 cap=12.0
+  [combo_multiphase_full_swa] EVAL step=240 val_ppl=8.055 (56s)
+  [combo_multiphase_full_swa] 20% | 60s elapsed | ETA 248s loss=1.947 cap=12.0
+  [combo_multiphase_full_swa] 25% | 76s elapsed | ETA 227s loss=1.778 cap=12.0
+  [combo_multiphase_full_swa] EVAL step=360 val_ppl=5.813 (85s)
+  [combo_multiphase_full_swa] 29% | 91s elapsed | ETA 219s loss=1.725 cap=12.0
+  [combo_multiphase_full_swa] 35% | 106s elapsed | ETA 198s loss=1.618 cap=12.7058175
+  [combo_multiphase_full_swa] EVAL step=480 val_ppl=5.136 (113s)
+  [combo_multiphase_full_swa] 39% | 121s elapsed | ETA 188s loss=1.570 cap=13.357312499999999
+  [combo_multiphase_full_swa] EVAL step=600 val_ppl=4.643 (141s)
+  [combo_multiphase_full_swa] 45% | 141s elapsed | ETA 173s loss=1.496 cap=14.233935
+  [combo_multiphase_full_swa] 51% | 156s elapsed | ETA 151s loss=1.425 cap=15.1218675
+  [combo_multiphase_full_swa] EVAL step=720 val_ppl=4.250 (169s)
+  [combo_multiphase_full_swa] 55% | 172s elapsed | ETA 142s loss=1.439 cap=15.7041375
+  [combo_multiphase_full_swa] 61% | 187s elapsed | ETA 121s loss=1.405 cap=16.59129
+  [combo_multiphase_full_swa] EVAL step=840 val_ppl=4.061 (197s)
+  [combo_multiphase_full_swa] 65% | 202s elapsed | ETA 109s loss=1.379 cap=17.219385
+  [combo_multiphase_full_swa] 70% | 217s elapsed | ETA 91s loss=1.340 cap=18.0
+  [combo_multiphase_full_swa] EVAL step=960 val_ppl=3.915 (225s)
+  [combo_multiphase_full_swa] 75% | 232s elapsed | ETA 79s loss=1.312 cap=18.0
+  [combo_multiphase_full_swa] 80% | 247s elapsed | ETA 61s loss=1.327 cap=18.0
+  [combo_multiphase_full_swa] EVAL step=1080 val_ppl=3.625 (253s)
+  [combo_multiphase_full_swa] 84% | 262s elapsed | ETA 48s loss=1.276 cap=18.0
+  [combo_multiphase_full_swa] EVAL step=1200 val_ppl=3.411 (280s)
+  [combo_multiphase_full_swa] 90% | 280s elapsed | ETA 32s loss=1.207 cap=18.0
+  [combo_multiphase_full_swa] 95% | 295s elapsed | ETA 15s loss=1.274 cap=18.0
+  [combo_multiphase_full_swa] EVAL step=1320 val_ppl=3.445 (308s)
+  [combo_multiphase_full_swa] 100% | 310s elapsed | ETA 1s loss=1.238 cap=18.0
+  [combo_multiphase_full_swa] 100% | 312s elapsed | ETA -0s loss=1.202 cap=18.0
+  [combo_multiphase_full_swa] SWA: test_ppl=3.307 val_ppl=3.328 (averaged 8 checkpoints)
+  [combo_multiphase_full_swa] DONE: test_ppl=3.454 val_ppl=3.475
+
+============================================================
+  ROUND 3 SUMMARY
+============================================================
+  Config                                Test PPL    SWA PPL
+  ----------------------------------- ---------- ----------
+  full_367k                                3.326          -
+  swa_90_c25                               3.327      3.260
+  swa_80_c50                               3.329      3.287
+  full_367k_pos_weighted                   3.329          -
+  pos_weighted                             3.330          -
+  baseline                                 3.341          -
+  combo                                    3.454      3.307
+  multiphase                               3.461          -
+
+Logs saved to /home/as04/3S/ece324/assessment2/round3_logs.json
+
+BEST: swa_90_c25 = PPL 3.260
