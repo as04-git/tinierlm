@@ -30,9 +30,9 @@ by roughly 10×.
 > Stochastic-Weight-Averaged (SWA) test perplexity of **3.062** for the winning
 > configuration. That is an *internal evaluation figure* measured by this
 > repository's own eval loop; it is distinct from the **3.0700** figure recorded
-> in the official course ranking (which is the number of record). The small gap
-> is down to differences in evaluation protocol/checkpoint, not a different
-> model.
+> in the official course ranking (which is the number of record). The exact
+> source of the small gap (evaluation harness or checkpoint selection) was not
+> recorded at the time; the official 3.0700 should be treated as authoritative.
 
 ## The model
 
@@ -198,4 +198,4 @@ work by the repository author.
 ## License
 
 MIT — see [LICENSE](LICENSE). The MIT license covers the original code in this
-repository; `src/soap.py` remains under the terms of its upstream project.
+repository; `src/soap.py` is from [nikhilvyas/SOAP](https://github.com/nikhilvyas/SOAP) (MIT license).
